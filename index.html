@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Racing Command Center: iRacing overlays</title>
+<meta name="description" content="Racing Command Center puts a track map, lap times, relative, RPM gauge, pit lane, flags, blind spot and voice pit commands on any monitor while you race in iRacing.">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="./"><img src="img/icon.png" alt="">Racing Command Center</a>
+  <div class="links"><a href="#widgets">Widgets</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
+</nav>
+<div class="band"><div class="wide">
+  <section class="hero">
+    <img class="icon" src="img/icon.png" alt="Racing Command Center app icon">
+    <div>
+      <h1>Racing Command Center</h1>
+      <p class="slogan">Everything you need to know, right where you look</p>
+      <p class="sub">See-through overlays for iRacing. Put each widget on any monitor, and it stays where you left it.</p>
+    </div>
+    <div class="cta">
+      <a class="btn" href="#widgets">See all the widgets</a>
+      <a class="btn ghost" href="support.html">How it works</a>
+    </div>
+    <p class="meta" style="margin:0">For Windows 10 and 11. Works with iRacing in borderless windowed mode.</p>
+  </section>
+
+  <div class="rig" aria-label="Some of the widgets during a race at Spa-Francorchamps">
+    <div class="col"><img src="img/trackmap.png" alt="Track map of Spa with every car, the leader in red, you in green and a yellow zone"></div>
+    <div class="col">
+      <img src="img/relative.png" alt="Relative with cars ahead and behind, safety rating, last lap, gap and iRating change">
+      <div class="row"><img src="img/rpm.png" alt="RPM gauge with gear, speed and pedal trace"><div class="col"><img src="img/timeoverview.png" alt="Predicted lap time with the delta bar"><img src="img/laptimes.png" alt="Best, last, optimal and fastest lap times"></div></div>
+    </div>
+  </div>
+
+  <h2>Built for the cockpit</h2>
+  <div class="features three">
+    <div class="feature"><h3>Every monitor, remembered</h3><p>Each widget is its own window. Drag it to any of up to four monitors and resize it. If a monitor goes missing, your layout waits for it to come back.</p></div>
+    <div class="feature"><h3>Out of the way</h3><p>Locked widgets let clicks pass through to the sim. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> to move and resize them.</p></div>
+    <div class="feature"><h3>As see-through as you like</h3><p>Set the background for each widget, from fully clear to solid, with a slider, the mouse wheel or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>PgUp</kbd>/<kbd>PgDn</kbd>.</p></div>
+    <div class="feature"><h3>Only when it matters</h3><p>Widgets hide between sessions. The pit lane, race pace and yellow-ahead widgets appear only when they apply.</p></div>
+    <div class="feature"><h3>Easy to read at speed</h3><p>A digital font for every time and a clean condensed font for everything else, with green for gaining and red for losing.</p></div>
+    <div class="feature"><h3>Leaves iRacing alone</h3><p>The app only reads iRacing's telemetry. It never changes iRacing's files or settings.</p></div>
+  </div>
+
+  <h2 id="widgets">The widgets</h2>
+  <p class="lead">Turn on just the ones you want. Each one has its own settings.</p>
+  <div class="widgets">
+    <div class="widget"><div class="pic"><img src="img/trackmap.png" alt="Track map widget"></div><div class="txt"><h3>Track map</h3><p>Every car on the track: the leader in red, you in green, everyone else in yellow. Shows the gap to the car ahead and behind, turning green when you gain and red when you lose, plus the session clock, track name and logo. Yellow zones and meatball flags appear right on the map, and cars that reset or tow blink orange.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/timeoverview.png" alt="Predicted lap widget"></div><div class="txt"><h3>Predicted lap</h3><p>Your predicted lap time, big and clear, with a delta bar that turns green as you improve and red as you fall back. Compare to your best, optimal or last lap.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/laptimes.png" alt="Lap times widget"></div><div class="txt"><h3>Lap times</h3><p>Best and last lap for the session, plus your all-time optimal and the fastest lap for this track and car. A new record blinks so you notice it.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/relative.png" alt="Relative widget"></div><div class="txt"><h3>Relative</h3><p>The cars around you on track, one to five on each side. Positions gained or lost, safety rating, last lap, gap and the iRating you stand to win or lose.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/rpm.png" alt="RPM gauge widget"></div><div class="txt"><h3>RPM gauge</h3><p>A rising shift-light wedge from green to yellow to red, your gear and speed in mph or km/h, and a six-second throttle and brake trace.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/delta.png" alt="Delta trace widget"></div><div class="txt"><h3>Delta trace</h3><p>Your live delta against the fastest lap of the session or your all-time best, corner by corner. It points out your weak spot, the corner that costs you most over five laps.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/pace.png" alt="Race pace widget"></div><div class="txt"><h3>Race pace</h3><p>In races, compares your best lap with the fastest car, the leader and the two cars ahead and behind you. On the grid it uses practice and qualifying times.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/hazard.png" alt="Yellow ahead widget"></div><div class="txt"><h3>Yellow ahead</h3><p>Pops up when a car is stopped, slow or off track in front of you, with a countdown to reaching it at your current speed. It turns red under three seconds.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/flags.png" alt="Flags widget"></div><div class="txt"><h3>Flags</h3><p>An LED-style flag board in true flag colours and patterns, with no text to read. Blinking is adjustable and never faster than once a second, so it is safe for photosensitive drivers.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/blindspot.png" alt="Blind spot widgets"></div><div class="txt"><h3>Blind spot</h3><p>One bar for each side of the car. A heat map shows where the other car is, from green at the ends to red when it is right alongside, with an arrow for which way it is moving.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/contact.png" alt="Contact widget"></div><div class="txt"><h3>Contact</h3><p>Each incident as it happens, its points, the lap and the driver you touched, with your running total for the session.</p></div></div>
+    <div class="widget"><div class="pic"><img src="img/adjust.png" alt="Car adjustments widget"></div><div class="txt"><h3>Car adjustments</h3><p>Brake bias on a car diagram, ABS and traction control levels, and a log of every in-car change you make, labelled with your own button names.</p></div></div>
+    <div class="widget span"><div class="pic"><img src="img/pit-countdown.jpg" alt="Pit lane widget counting down the stalls to your box"></div><div class="txt"><h3>Pit lane</h3><p>Appears on pit road. Pit limiter on or off, your speed against the limit, the distance to your box and a countdown of the stalls left, from yellow to orange to red. Tire wear and temperatures for every corner of each tire. Stall spacing is learned for each track.</p></div></div>
+  </div>
+
+  <h2 id="voice">Comms center: talk to your crew</h2>
+  <p class="lead">Keep your hands on the wheel. Say what you need and the app sets it up in iRacing.</p>
+  <div class="voice">
+    <div class="pic"><img src="img/comms.png" alt="Comms center widget with the pit stop tab open"></div>
+    <div>
+      <div class="says"><span>"change four tires"</span><span>"add twenty liters"</span><span>"left front up two psi"</span><span>"fill the tank"</span><span>"fast repair"</span><span>"tear off"</span><span>"bias forward two"</span><span>"chase camera"</span><span>"watch the leader"</span><span>"next incident"</span><span>"back to live"</span></div>
+      <ul>
+        <li><b>Pit stop:</b> tires by corner, side or all four, tire pressure in psi or kPa, fuel in litres or gallons, fast repair and tear-offs.</li>
+        <li><b>Chat:</b> open chat, reply and send your chat macros.</li>
+        <li><b>Camera and replay:</b> switch cameras, watch yourself or the leader, play, pause, rewind and jump between incidents and laps.</li>
+        <li><b>In the car:</b> move brake bias forward or back without letting go of the wheel.</li>
+        <li>Works offline with Windows speech recognition. Add a wake word, set how sure it must be, and mute it with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Smart about every track</h2>
+  <div class="features">
+    <div class="feature"><h3>Maps for 424 layouts</h3><p>Uses iRacing's own map for the track you're on, downloaded once and kept. It also includes outlines for 40 Grand Prix circuits and 28 ovals, and can draw any other track from one clean lap.</p></div>
+    <div class="feature"><h3>Your best sectors, kept forever</h3><p>Your all-time best sectors and optimal lap are saved for every track and car, the moment you beat one.</p></div>
+    <div class="feature"><h3>Practice to race</h3><p>Delta and pace use your best sectors in practice and the fastest car in the race.</p></div>
+  </div>
+
+  <h2>Easy to live with</h2>
+  <div class="features">
+    <div class="feature"><h3>One installer</h3><p>A single Windows installer with nothing else to set up. At first start it checks the Windows settings it needs, like microphone access, and can start with Windows.</p></div>
+    <div class="feature"><h3>Updates in one click</h3><p>Settings shows the version you have. Press Update and the new version downloads, installs and reopens by itself.</p></div>
+    <div class="feature"><h3>Your way</h3><p>mph or km/h, litres or gallons, psi or kPa, colours, refresh rates, sector counts and a light or dark Settings page with large text.</p></div>
+    <div class="feature"><h3>Try it without the sim</h3><p>Turn on demo data in Settings to see every widget in a made-up race at Spa.</p></div>
+  </div>
+
+  <footer><span>© 2026 Ken Price</span><span><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a></span></footer>
+</div></div>
+</body>
+</html>

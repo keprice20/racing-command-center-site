@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Racing Command Center Support</title>
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="./"><img src="img/icon.png" alt="">Racing Command Center</a>
+  <div class="links"><a href="./#widgets">Widgets</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
+</nav>
+<div class="band"><main>
+<h1>Support</h1>
+<p class="meta">Help for Racing Command Center on Windows</p>
+<div class="panel"><p><strong>Something not working?</strong> Open Settings from the tray icon and check the version in its title. If the app closed unexpectedly, it keeps a crash log and a diagnostics file in <code>%APPDATA%\Racing Command Center</code>. Include them when you report a problem.</p></div>
+
+<h2>Common questions</h2>
+<details open><summary>I can't see the widgets over iRacing</summary>
+<p>Set iRacing's display to borderless windowed (Options, Graphics, untick full screen). Windows can't draw overlays on top of a true full-screen game. The widgets also stay hidden until you are in a session; Settings opens instead so you can see the app is running.</p></details>
+<details><summary>How do I move or resize a widget?</summary>
+<p>Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>, or use the tray icon, Move and resize widgets. Each widget gets a dashed yellow frame. Drag it anywhere, on any monitor, and drag the yellow corner to resize it. Press the same keys again to lock them, and clicks go through to the sim.</p></details>
+<details><summary>My widgets moved after I unplugged a monitor</summary>
+<p>They don't move. Widgets on a missing monitor wait, and go back to their spot as soon as the monitor is back. If Windows renumbers your monitors, they are matched by name and size. Tray, Reset widget positions puts everything back on the main monitor.</p></details>
+<details><summary>How do I make a widget more see-through?</summary>
+<p>Each widget has its own background slider in Settings. In edit mode you can also scroll the mouse wheel over a widget, or press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>PgUp</kbd> or <kbd>PgDn</kbd>.</p></details>
+<details><summary>The track map says "Drive one clean lap"</summary>
+<p>For most tracks the app uses iRacing's own map. If it can't find one, it follows your car for one full lap off pit road, draws the outline and saves it. After that the map is instant.</p></details>
+<details><summary>How do I use voice commands?</summary>
+<p>Turn on the Comms center in Settings and press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> to start or stop listening. It uses Windows' built-in English speech recognition, which works offline. You can add a wake word, such as "crew", and choose how sure it must be before acting. Use the "Try a command" box in Settings to test a phrase by typing it.</p></details>
+<details><summary>Voice says "Voice needs Windows"</summary>
+<p>Windows needs microphone access turned on and an English speech recognizer installed. Settings, Windows setup lists what's missing and can open the right Windows page for you.</p></details>
+<details><summary>How does brake bias by voice work?</summary>
+<p>In Settings, Car adjustments, enter the keys you use for brake bias forward and back. Then say "bias forward" or "bias back", with a number for several steps. You can also list your button names so the Car adjustments widget logs each change with your own labels.</p></details>
+<details><summary>Where are my best laps kept?</summary>
+<p>Your all-time best sectors for each track and car are saved in <code>%APPDATA%\Racing Command Center\best-laps</code> as readable files. Demo data never touches them.</p></details>
+<details><summary>How do I update the app?</summary>
+<p>Open Settings, Updates and press Update. The new version downloads with a progress bar, installs and reopens by itself. Your settings and layouts are kept.</p></details>
+<details><summary>Can I try it without iRacing?</summary>
+<p>Yes. Tick "Show demo data" in Settings to see every widget in a made-up race at Spa. Demo data switches off when the app restarts.</p></details>
+<details><summary>Does it change my iRacing settings?</summary>
+<p>No. Racing Command Center only reads iRacing's telemetry. The only things it changes are a few Windows settings you approve at start-up, like microphone access and starting with Windows.</p></details>
+
+<footer><span>Racing Command Center is made by Ken Price, an independent developer.</span><span><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a></span></footer>
+</main></div>
+</body>
+</html>
