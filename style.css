@@ -51,6 +51,8 @@ footer a{color:var(--mute)}
 .widget .txt{padding:16px 18px 18px}
 .widget h3{margin:0 0 6px;font-size:17px}
 .widget p{margin:0;color:var(--mute);font-size:15px}
+.widget.side{grid-column:1/-1;flex-direction:row;align-items:center}.widget.side .pic{height:320px;align-self:stretch;flex:none;width:55%}
+@media (max-width:760px){.widget.side{flex-direction:column;align-items:stretch}.widget.side .pic{width:auto;height:240px}}
 .widget.span{grid-column:1/-1}
 .widget.span .pic{height:auto}
 .widget.span .pic img{max-height:none;width:100%}
@@ -59,5 +61,5 @@ footer a{color:var(--mute)}
 .voice .pic img{border-radius:8px}
 .says{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
 .says span{background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:4px 12px;font-size:14px}
-@media (max-width:760px){.rig{grid-template-columns:1fr}.rig>.col:first-child img{max-width:420px;margin:0 auto}.voice{grid-template-columns:1fr}}
+@media (max-width:760px){.rig{grid-template-columns:1fr}.rig>.col:first-child img{max-width:min(420px,100%);margin:0 auto}.voice{grid-template-columns:1fr}}
 @media (max-width:600px){nav .links{gap:12px;font-size:14px}.widgets{grid-template-columns:1fr}}
